@@ -1,0 +1,23 @@
+{
+  "name": "The Unbreakable Thread",
+  "short_name": "Rakhi ✦ Magic",
+  "description": "A Magical 3D Raksha Bandhan Experience for Sanjari",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07150e",
+  "theme_color": "#07150e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/assets/ui/pwa-icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
